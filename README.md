@@ -1,16 +1,22 @@
-## Hi there 👋
+# ¡Hola! Soy Mario 👋
 
-<!--
-**mrg0995/mrg0995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy un estudiante apasionado por el desarrollo de software. Actualmente estoy estudiando un Máster en Full Stack Developer y estoy enfocado en construir herramientas útiles que resuelven problemas cotidianos usando **Python**.
 
-Here are some ideas to get you started:
+## 🛠️ Mi Stack Tecnológico
+- **Lenguajes:** Python
+- **Frameworks:** Streamlit
+- **Herramientas:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Proyectos Destacados
+
+### 💸 [MoneyTracker](https://github.com/mrg0995/MoneyTracker)
+Aplicación de finanzas personales para el control de ingresos y gastos con visualización de datos en tiempo real.
+
+### 🔐 [SafePass_Gen](https://github.com/mrg0995/SafePass_Gen)
+Generador de contraseñas de alta seguridad con evaluación de robustez y estándares criptográficos.
+
+### 🎮 [GameVault](https://github.com/mrg0995/GamingVault)
+Gestor de bibliotecas de videojuegos para organizar colecciones y estados de progreso.
+
+---
+📫 **¿Quieres contactar conmigo?** [mrg0995@gmail.com]
