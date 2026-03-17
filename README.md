@@ -9,14 +9,17 @@ Soy un estudiante apasionado por el desarrollo de software. Actualmente estoy es
 
 ## 🚀 Proyectos Destacados
 
+### 🎮 [GameVault](https://github.com/mrg0995/GamingVault)
+Gestor de bibliotecas de videojuegos para organizar colecciones y estados de progreso.
+
 ### 💸 [MoneyTracker](https://github.com/mrg0995/MoneyTracker)
 Aplicación de finanzas personales para el control de ingresos y gastos con visualización de datos en tiempo real.
 
 ### 🔐 [SafePass_Gen](https://github.com/mrg0995/SafePass_Gen)
 Generador de contraseñas de alta seguridad con evaluación de robustez y estándares criptográficos.
 
-### 🎮 [GameVault](https://github.com/mrg0995/GamingVault)
-Gestor de bibliotecas de videojuegos para organizar colecciones y estados de progreso.
+### 🌤️ [SkyCast](https://github.com/mrg0995/SkyCast)
+Aplicación meteorológica en tiempo real que conecta con la API de OpenWeatherMap.
 
 ---
 📫 **¿Quieres contactar conmigo?** [mrg0995@gmail.com]
