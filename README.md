@@ -21,5 +21,8 @@ Generador de contraseñas de alta seguridad con evaluación de robustez y están
 ### 🌤️ [SkyCast](https://github.com/mrg0995/SkyCast)
 Aplicación meteorológica en tiempo real que conecta con la API de OpenWeatherMap.
 
+### ⚖️ [UniversalConverterPro](https://github.com/mrg0995/UniversalConverterPro)
+Herramienta integral de conversión con 9 módulos especializados y tipos de cambio de divisas en tiempo real.
+
 ---
 📫 **¿Quieres contactar conmigo?** [mrg0995@gmail.com]
