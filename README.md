@@ -1,31 +1,34 @@
-# ¡Hola! Soy Mario 👋
+# Hi there! I'm Mario 👋
 
-Soy un estudiante apasionado por el desarrollo de software. Actualmente estoy estudiando un Máster en Full Stack Developer y estoy enfocado en construir herramientas útiles que resuelven problemas cotidianos usando **Python**.
+I am a software development enthusiast currently pursuing a **Full Stack Developer Master's Degree**. I focus on building practical tools that solve everyday problems using **Python** and modern web frameworks.
 
-## 🛠️ Mi Stack Tecnológico
-- **Lenguajes:** Python
-- **Frameworks:** Streamlit
-- **Herramientas:** Git, GitHub, VS Code
+## 🛠️ My Tech Stack
+- **Languages:** Python (Advanced Logic & Data Processing)
+- **Frameworks:** Streamlit, Pandas
+- **APIs & Tools:** OpenWeatherMap, ExchangeRate API, Git, GitHub, VS Code
+- **Frontend Basics:** HTML5, CSS3 (UI Customization)
 
-## 🚀 Proyectos Destacados
+## 🚀 Featured Projects
 
-### 🎮 [GameVault](https://github.com/mrg0995/GamingVault)
-Gestor de bibliotecas de videojuegos para organizar colecciones y estados de progreso.
+### 🎮 [GamingVault](https://github.com/mrg0995/GamingVault)
+A personal video game library manager to organize collections, track progress, and celebrate achievements.
 
 ### 💸 [MoneyTracker](https://github.com/mrg0995/MoneyTracker)
-Aplicación de finanzas personales para el control de ingresos y gastos con visualización de datos en tiempo real.
+Personal finance application for income and expense tracking with real-time data visualization and analytics.
 
-### 🔐 [SafePass_Gen](https://github.com/mrg0995/SafePass_Gen)
-Generador de contraseñas de alta seguridad con evaluación de robustez y estándares criptográficos.
+### 🔐 [SafePass Gen](https://github.com/mrg0995/SafePass_Gen)
+High-security password generator built with cryptographic standards and real-time robustness evaluation.
 
 ### 🌤️ [SkyCast](https://github.com/mrg0995/SkyCast)
-Aplicación meteorológica en tiempo real que conecta con la API de OpenWeatherMap.
+Real-time weather dashboard integrated with OpenWeatherMap API and interactive geospatial mapping.
 
-### ⚖️ [UniversalConverterPro](https://github.com/mrg0995/UniversalConverterPro)
-Herramienta integral de conversión con 9 módulos especializados y tipos de cambio de divisas en tiempo real.
+### ⚖️ [Universal Converter Pro](https://github.com/mrg0995/UniversalConverterPro)
+A comprehensive conversion suite with 9 specialized modules and real-time global currency exchange rates.
 
-### 📋 [TaskMaster](https://github.com/mrg0995/TaskMaster)
-Tablero de gestión de proyectos estilo Kanban diseñado para organizar tareas de forma visual y eficiente.
+### 📋 [TaskMaster Kanban](https://github.com/mrg0995/TaskMaster)
+Visual project management board designed for efficient workflow organization and task tracking.
 
 ---
-📫 **¿Quieres contactar conmigo?** [mrg0995@gmail.com]
+
+📫 **Want to connect?** Feel free to reach out via email: [mrg0995@gmail.com](mailto:mrg0995@gmail.com)  
+Or check my latest commits right here! 🚀
