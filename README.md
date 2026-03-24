@@ -24,5 +24,8 @@ Aplicación meteorológica en tiempo real que conecta con la API de OpenWeatherM
 ### ⚖️ [UniversalConverterPro](https://github.com/mrg0995/UniversalConverterPro)
 Herramienta integral de conversión con 9 módulos especializados y tipos de cambio de divisas en tiempo real.
 
+### 📋 [TaskMaster](https://github.com/mrg0995/TaskMaster)
+Tablero de gestión de proyectos estilo Kanban diseñado para organizar tareas de forma visual y eficiente.
+
 ---
 📫 **¿Quieres contactar conmigo?** [mrg0995@gmail.com]
