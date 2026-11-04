@@ -1,12 +1,12 @@
 # Hi there! I'm Mario 👋
 
-I am a software development enthusiast currently pursuing a **Full Stack Developer Master's Degree**. I focus on building practical tools that solve everyday problems using **Python** and modern web frameworks.
+I am a software development enthusiast currently pursuing a **Full Stack Developer Master's Degree**.
 
 ## 🛠️ My Tech Stack
-- **Languages:** Python (Advanced Logic & Data Processing)
-- **Frameworks:** Streamlit, Pandas
-- **APIs & Tools:** OpenWeatherMap, ExchangeRate API, Git, GitHub, VS Code
-- **Frontend Basics:** HTML5, CSS3 (UI Customization)
+- **Languages:** Python, TypeScript, JavaScript, C#.
+- **Frameworks:** Angular, Streamlit, Pandas.
+- **APIs & Tools:** Git, GitHub, Visual Studio, OpenWeatherMap, ExchangeRate API.
+- **Frontend Basics:** HTML5, CSS3.
 
 ## 🚀 Featured Projects
 
